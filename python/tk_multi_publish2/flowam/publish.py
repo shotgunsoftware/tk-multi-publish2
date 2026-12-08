@@ -1006,5 +1006,6 @@ def _add_variant_set_component(
         asset_id=asset_id,
         components=[variant_set_comp],
         components_action=medm_model.ListAction.ADD,
+        version_mode=medm_model.NamedVersionChangeEnum.UPDATES_LATEST,
     )
     return FlowAsset(medm_asset)
